@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyShift</string>
+    <string-array name="request_types">
+        <item>Swap</item>
+        <item>Cover</item>
+        <item>Time Change</item>
+    </string-array>
+</resources>
